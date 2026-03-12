@@ -1,0 +1,112 @@
+hr {
+  width: 1000px;
+}
+
+
+
+/* Assignments-1 */
+
+
+
+.assignments-1 {
+  width: 800px;
+  margin: 10px auto;
+  background-color: #eee;
+  text-transform: capitalize;
+  
+}
+.assignments-1 .assign-1 {
+  padding: 10px;
+  font-size: 60px;
+  text-align: center;
+  text-shadow: 2px 2px #f44336,
+    4px 4px #2196f3,
+    6px 6px #9c27b0;
+}
+
+
+
+/* Assignments-2 */
+
+
+
+.assignments-2 {
+  width: 800px;
+  margin: 10px auto;
+  background-color: #eee;
+}
+.assignments-2 p {
+  padding: 10px;
+  text-align: center;
+}
+.assignments-2 .one {
+  text-transform:uppercase;
+}
+.assignments-2 .two {
+  text-transform: capitalize;
+}
+.assignments-2 .three {
+  text-transform: lowercase;
+}
+
+
+
+/* Assignments-3 */
+
+
+
+.assignments-3 {
+  margin: 10px auto;
+  text-transform: capitalize;
+}
+.assignments-3 div {
+  width: 400px;
+  background-color: #eee;
+  margin: 20px auto;
+  padding: 20px;
+  height: 10px;
+  text-transform: math-auto;
+  font-size: 18px;
+  height: fit-content;
+}
+.assignments-3 .assign-1 {
+}
+.assignments-3 .assign-2 {
+  overflow: hidden;
+  padding: 0 20px 40px 20px;
+  text-overflow: unset;
+  word-break: normal;
+  line-height: 62px;
+  height: 21px;
+}
+.assignments-3 .assign-3 {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+/* Assignments-4 */
+
+
+
+.assignments-4 {
+  width: 300px;
+  margin: 30px auto;
+  background-color: #eee;
+  text-transform: capitalize;
+  text-align: center;
+}
+.assignments-4 a {
+  padding: 30px;
+  color: white;
+  display: block;
+  font-size: 60px;
+  font-weight: bold;
+  background-color: #009688;
+  text-decoration: none;
+  border-bottom: #00514a 15px solid;
+}
+
+

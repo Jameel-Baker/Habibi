@@ -1,0 +1,71 @@
+/* Assignments 01
+* Title *
+.title {
+}
+
+* Nav *
+#nav {
+}
+
+* div *
+div {
+}
+
+* H2 *
+h2 {
+} */
+
+
+ /* Assignments 05
+ 
+ * Valid *
+._user-name {
+}
+
+* Valid *
+.-user-name {
+}
+
+* Valid *
+.1user-name {
+}
+
+* Not Valid *
+.@user-name {
+}
+
+* Not Valid *
+.user@name {
+}
+
+* Valid *
+._user10name {
+}
+
+* ? *
+.u {
+}
+ */
+ 
+ /* Assignments 06
+
+* Bad *
+.USERNAME {
+}
+
+* Bad *
+.UserName {
+}
+
+* Good *
+.user-name {
+}
+
+* Bad *
+.userName {
+}
+
+* Bad *
+.usernameprofile {
+}
+ */

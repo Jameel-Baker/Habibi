@@ -1,0 +1,65 @@
+hr {
+  width: 90vw;
+}
+
+
+/* Assignments-1 */
+
+
+
+.assignments-1 {
+  background-color: #eee;
+  width: 80vw;
+  margin: 20px auto;
+  padding: 10px;
+  font-weight: bold;
+  text-align: center;
+  text-transform: capitalize;
+}
+.assignments-1 div p {
+  background-color: #ddd;
+  padding: 20px 0;
+  margin: 0;
+  margin-left: 20px;
+  margin-top: 20px;
+  float: left;
+
+}
+.assignments-1 .assign-1 p {
+  width: calc(100% - 40px);
+}
+.assignments-1 .assign-2 p {
+  width: calc((100% - 80px) / 3);
+  /* margin-left: 10px; */
+}
+.assignments-1 .assign-3 p {
+  width: calc(( 100% - 60px) /2 );
+  /* margin-left: 10px; */
+}
+.assignments-1 .assign-4 p {
+  width: calc(( 100% - 100px ) / 4 );
+  margin-bottom: 20px;
+}
+.clear {
+  clear: both;
+}
+
+/* Assignments-2 */
+
+
+.assignments-2 div {
+  margin: 20px auto;
+  width: 300px;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 20px;
+  background-color:#b3b3b3; /* Get The Background From Image */
+  color: black;
+}
+.assignments-2 .one {
+  background-color: rgb(179 179 179 / 0.1); /* Get The Background From Image */
+}
+.assignments-2 .two {
+  background-color:#b3b3b3; /* Get The Background From Image */
+  opacity: 0.1;
+}

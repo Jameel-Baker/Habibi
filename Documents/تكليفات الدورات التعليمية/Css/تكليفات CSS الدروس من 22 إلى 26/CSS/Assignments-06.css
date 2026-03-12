@@ -1,0 +1,87 @@
+hr {
+  width: 800px;
+}
+
+
+
+/* Assignments-1 */
+
+
+
+.assignments-1 {
+  width: 800px;
+  margin: 20px auto;
+  font-size: 32px;
+}
+.assignments-1 div {
+  padding: 40px;
+  text-align: center;
+  /* border: #ff5722 4px solid; */
+  border: #009688 4px solid;
+  margin: 0;
+}
+.assignments-1 div p {
+  background-color: #ddd;
+  padding: inherit;
+  text-align: center;
+  border: inherit;
+  margin: inherit;
+}
+
+
+/* Assignments-2 */
+
+
+
+.assignments-2 {
+  width: 800px;
+  margin: 20px auto;
+  font-size: 80px;
+  text-transform: capitalize;
+}
+.assignments-2 div {
+  padding: 20px;
+  text-align: center;
+}
+.assignments-2 .assign-1 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 300;
+}
+.assignments-2 .assign-2 {
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+}
+.assignments-2 .assign-3 {
+  font-family: "Jomhuria", serif;
+  font-weight: 400;
+}
+
+
+/* Assignments-3 */
+
+
+
+.assignments-3 {
+  width: 800px;
+  margin: 20px auto;
+  
+}
+.assignments-3 div {
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+}
+.assignments-3 .assign-1 {
+  font-size: 3.125rem;
+  /* font-size: 2.5rem; */
+}
+.assignments-3 .assign-2 {
+  font-size: 2.5rem;
+  /* font-size: 2rem; */
+}
+.assignments-3 .assign-3 {
+  font-size: 1.875rem;
+  /* font-size: 1.5rem; */
+}
+
+

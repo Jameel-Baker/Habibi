@@ -1,0 +1,58 @@
+hr {
+  width: 1000px;
+}
+
+
+
+/* Assignments-1 */
+
+
+
+.assignments-1 {
+  width: 1000px;
+  background-color: #eee;
+  padding: 20px;
+  margin: auto;
+}
+
+.assignments-1 .parent ,
+.assignments-1 .title{
+  width: fit-content;
+  margin: 0 auto;
+}
+.assignments-1 .parent .child .title {
+  color: red;
+}
+.assignments-1 .parent .title {
+  color: blue;
+}
+.assignments-1 .parent p ,.assignments-1 .title {
+  color: green;
+}
+
+
+
+/* Assignments-2 */
+
+
+
+.assignments-2 {
+  width: 1000px;
+  background-color: #eee;
+  padding: 20px;
+  margin: auto;
+  color: white;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+}
+.assignments-2 div {
+  margin: 20px;
+  background-color: #a52a2a;
+  text-transform: capitalize;
+  padding: 20px;
+  width: fit-content;
+  max-width: 400px;
+  max-height: 37px;
+  overflow: hidden;
+
+}

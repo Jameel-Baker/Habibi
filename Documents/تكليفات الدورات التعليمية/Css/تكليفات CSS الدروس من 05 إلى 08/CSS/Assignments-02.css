@@ -1,0 +1,136 @@
+hr {
+  width: 1500px;
+}
+
+
+
+/* Assignments-02 */
+
+
+
+.assignments-1 div {
+  width: 500px;
+  color: white;
+  padding: 20px ;
+  background-color: blueviolet;
+  margin: 20px auto;
+}
+.assignments-1 .assign-1-shape-2 {
+  background-color: hsla(271, 76%, 53%, 0.5)
+}
+.assignments-1 .assign-1-shape-3 {
+  background-color: #8a2ce21a;
+}
+
+
+
+/* Assignments-02 */
+
+
+
+.assignments-2 {
+  width: 885px;
+  color: white;
+  margin: 0 auto;
+  
+}  
+.assignments-2 div {
+  background-color: #eee;
+  background-image: url(https://elzero.org/wp-content/uploads/2021/02/css-assignment-5-8.png);
+  display: inline-block;
+  width: 400px;
+  height: 400px;
+  margin: 20px
+}
+.assignments-2 .assign-2-shape-1 {
+  background-repeat: no-repeat;
+}
+.assignments-2 .assign-2-shape-2 {
+  background-repeat: repeat-y;
+  
+}
+.assignments-2 .assign-2-shape-3 {
+  background-repeat: repeat-x;
+  
+}
+.assignments-2 div p {
+  padding: 0 16px;
+}
+
+
+
+/* Assignments-03 */
+
+
+
+.assignments-3 {
+  width: 885px;
+  margin: 0 auto;
+  color: white;
+  
+}  
+.assignments-3 div {
+  width: 400px;
+  height: 400px;
+  background-color: #eee;
+  background-image: url(https://elzero.org/wp-content/uploads/2021/02/css-assignment-5-8.png);
+  display: inline-block;
+  margin: 20px;
+}
+.assign-3-shape-1 {
+  background-repeat: no-repeat;
+}
+.assign-3-shape-2 {
+  background-position: right;
+  background-repeat: repeat-y;
+  
+}
+.assign-3-shape-3 {
+  background-position: bottom;
+  background-repeat: repeat-x;
+}
+.assignments-3 div p {
+  padding: 0 16px;
+}
+
+
+
+/* Assignments-04*/
+
+
+.assignments-4 {
+  width: 885px;
+  margin: 0 auto;
+  color: white;
+  
+}  
+.assignments-4 div {
+  width: 400px;
+  height: 400px;
+  background-color: #eee;
+  background-image: url(https://elzero.org/wp-content/uploads/2021/02/css-assignment-5-8.png);
+  display: inline-block;
+  margin: 20px;
+}
+.assign-4-shape-1 {
+  background-repeat: no-repeat;
+  background-size: 80%;
+}
+.assign-4-shape-2 {
+  background-position: right;
+  background-repeat: repeat-y;
+  background-size: 80%;
+  
+}
+.assign-4-shape-3 {
+  background-position: bottom;
+  background-repeat: repeat-x;
+  background-size: 80%;
+}
+.assignments-4div p {
+  padding: 0 16px;
+}
+
+
+
+

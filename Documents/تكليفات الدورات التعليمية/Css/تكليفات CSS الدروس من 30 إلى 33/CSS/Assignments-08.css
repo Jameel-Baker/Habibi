@@ -1,0 +1,175 @@
+hr {
+  width: 90vw;
+}
+
+
+
+
+
+
+
+/* Assignments-1 */
+
+
+
+.assignments-1 {
+  height: 300px;
+  width: 600px;;
+  position: relative;
+  background-color: #eee;
+  margin: 20px auto;
+}
+.assignments-1 div {
+  height: 180px;
+  width: 180px;
+  position: absolute;
+}
+.assignments-1 .green {
+  background-color: #009688;
+  z-index: 4;
+  left: 315px;
+  top: 50px;
+}
+.assignments-1 .red {
+  background-color: #f44336;
+  z-index: 5;
+  left: 330px;
+  top: 65px;
+}
+.assignments-1 .blue {
+  background-color: #03a9f4;
+  z-index: 3;
+  left: 300px;
+  top: 35px;
+}
+.assignments-1 .black {
+  background-color: #333333;
+  z-index: 2;
+  left: 300px;
+  top: 50px;
+}
+
+
+
+/* Assignments-2 */
+
+
+
+.assignments-2 div {
+  width: 400px;
+  margin: 20px auto;
+  background-color: #eee;
+  padding: 20px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: #f44336 #2196f3;
+  text-align: center;
+  position: relative;
+}
+.assignments-2 div span {
+background-color: #03a9f4;
+padding: 7px 15px;
+color: white;
+border-color: #f44336;
+border-style: solid;
+border-width: 2px;
+position: absolute;
+/* font-weight: bold; */
+}
+.assignments-2 div .top-left {
+  top: -16px;
+  left: -20px;
+  border-width: 0 3px 0 0;
+}
+.assignments-2 div .bottom-left {
+  bottom: -16px;
+  left: -20px;
+  border-width: 0 3px 0 0;
+}
+.assignments-2 div .top-right {
+  top: -16px;
+  right: -20px;
+  border-width: 0 0 0 3px;
+}
+.assignments-2 div .bottom-right {
+  bottom: -16px;
+  right: -20px;
+  border-width: 0 0 0 3px;
+}
+
+
+/* Assignments-3 */
+
+
+
+.assignments-3 {
+  width: 640px;
+  margin: 20px auto;
+}
+.assignments-3 ul {
+  padding: 0;
+}
+.assignments-3 .html,
+.assignments-3 .css,
+.assignments-3 .javascript {
+  background-color: #eee;
+  margin: 20px;
+  padding: 10px;
+  list-style: none;
+}
+.assignments-3 ul li{
+  /* list-style: none; */
+  background-color: #ffffff;
+  margin: 10px;
+  padding: 10px;
+}
+.assignments-3 .css ol {
+  list-style-type:  upper-roman;
+}
+.assignments-3 .javascript li {
+    list-style-type: circle;
+    list-style-position: inside;
+}
+
+
+/* Assignments-4 */
+.assignments-4 {
+  width: 800px;
+  margin: 20px auto;
+  text-transform: capitalize;
+}
+.assignments-4 table caption {
+  font-weight: bold;
+  padding: 10px;
+}
+.assignments-4 table {
+  margin: 20px auto;
+}
+.assignments-4 .assign-1 thead td {
+  font-weight: bold;
+  color: white;
+  background-color: #404040;
+  padding: 15px;
+}
+.assignments-4 .assign-1 td {
+  background-color: #eeeeee;
+  padding: 10px 30px;
+  text-align: center;
+}
+.assignments-4 table tbody tr td img {
+  width: 72px;
+  height: 72px;
+}
+.assignments-4 table tbody tr td button {
+  border: none;
+  color: white;
+  text-transform: capitalize;
+  padding: 5px 10px;
+  border-radius: 2px;
+}
+.assignments-4 table tbody tr td .view {
+  background-color: #03a9f4;
+}
+.assignments-4 table tbody tr td .delete {
+  background-color: #e91e63;
+}

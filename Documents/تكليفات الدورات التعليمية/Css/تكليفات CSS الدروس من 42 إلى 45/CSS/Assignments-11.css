@@ -1,0 +1,78 @@
+hr {
+  width: 80vw;
+}
+:root {
+  --mainColor: #009688;
+  --mainPadding: 10px;
+}
+
+
+/* Assignments-1 */
+
+
+
+.assignments-1 {
+  margin: 70px auto 20px;
+  width: 600px;
+  padding: 20px;
+  text-align: center;
+  background-color: #eee;
+  height: 200px;
+  text-transform: capitalize;
+  transition: margin 0.5s;
+}
+.assignments-1 .assign-1 {
+}
+.assignments-1:hover {
+  margin-top: 20px ;
+}
+.assignments-1 .assign-2 {
+  background-color: #ddd;
+  padding: 20px;
+  margin: 10px;
+  transition: margin 0.5s 0.5s ;
+}
+.assignments-1:hover .assign-2 {
+  margin-top: 50px;
+}
+
+
+
+/* Assignments-2 */
+
+
+
+.assignments-2 div {
+  background-color: #eee !important;
+  color: transparent !important;
+  width: 400px;
+  margin: 20px auto;
+  border: none !important;
+  font-size: 20px !important;
+  text-align: center;
+}
+.assignments-2 div::before {
+  
+  content: "Elzero";
+  color: black;
+  font-weight: bold;
+  position: absolute;
+  /* text-align: center; */
+}
+
+
+
+/* Assignments-3 */
+
+
+
+.assignments-3 div{
+  background-color: #eee;
+  width: 400px;
+  color: var(--mainColor, red);
+  margin: 20px auto;
+  border: 2px var(--mainColor, black) solid;
+  padding: var(--mainPadding, 10px);
+}
+
+
